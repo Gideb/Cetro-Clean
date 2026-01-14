@@ -1,73 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CETRO | HOME</title>
+    <meta name="theme-color" content="#118d49">
+
+    <meta name="description"
+      content="Professional cleaning services for homes, offices, and commercial spaces. CETRO provides reliable, eco-friendly cleaning solutions." />
+    <title>CETRO - Professional Cleaning Services</title>
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon" />
     <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   </head>
+
   <body>
     <div class="container">
       <header>
         <div class="top-header">
           <div class="header-image">
-            <img src="./images/logo.png" alt="" width="80px" />
+            <img src="./images/logo.png" alt="CETRO Cleaning Services Logo" width="80px" />
           </div>
+          
+          <button class="menu-toggle" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+          </button>
+          
           <nav>
-            <ul>
-              <li>
-                <a href="index.html"
-                  >Home <span class="fas fa-chevron-down"></span
-                ></a>
-                <ul class="dropdown">
-                  <li>
-                    <a href="#">Soon</a>
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <a href="index.html"
-                  >Services <span class="fas fa-chevron-down"></span
-                ></a>
-                <ul class="dropdown">
-                  <li>
-                    <a href="#">Soon</a>
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <a href="index.html"
-                  >Projects <span class="fas fa-chevron-down"></span
-                ></a>
-                <ul class="dropdown">
-                  <li>
-                    <a href="#">Soon</a>
-                  </li>
-                </ul>
-              </li>
+            <ul class="nav-menu">
+              <li><a href="#">Home</a></li>
+              <li><a href="#grid">Services</a></li>
+              <li><a href="#featured-service">Projects</a></li>
               <li>
                 <a href="#">Pages <span class="fas fa-chevron-down"></span></a>
                 <ul class="dropdown">
-                  <li>
-                    <a href="#">Soon</a>
-                  </li>
+                  <li><a href="#">Soon</a></li>
                 </ul>
               </li>
               <li>
                 <a href="#">Blog <span class="fas fa-chevron-down"></span></a>
                 <ul class="dropdown">
-                  <li>
-                    <a href="#">Soon</a>
-                  </li>
+                  <li><a href="#">Soon</a></li>
                 </ul>
               </li>
-              <li>
-                <a href="#">Contact Us</a>
-              </li>
+              <li><a href="#trusted-partners">Contact Us</a></li>
             </ul>
           </nav>
 
@@ -85,11 +61,16 @@
               </a>
             </p>
           </div>
+
         </div>
+
+
+
+
         <div class="middle-header">
           <h1>Clean <span class="green"> Space Starts </span> Here</h1>
           <p>
-            Professional cleaning Services for offices, homes, commercial spaces
+            Professional Cleaning Services for offices, homes, commercial spaces
             - done right, every time.
           </p>
 
@@ -101,10 +82,11 @@
         </div>
       </header>
       <main>
-        <section id="about">
+        <section id="about" class="animate">
           <div class="about">
             <div class="about-img">
-              <img src="./images/clean-sil.png" alt="" />
+              <img loading="lazy" src="./images/clean-sil.png" alt="Professional cleaning service illustration"
+                loading="lazy" />
             </div>
             <div class="about-text">
               <h6>ABOUT CLEANING AGENCY</h6>
@@ -115,8 +97,8 @@
               </h2>
 
               <p>
-                We are commited to delivering exceptional cleaning services that
-                leav your spaces sparkling clean and hygienic. Our professional
+                We are committed to delivering exceptional cleaning services that
+                leave your spaces sparkling clean and hygienic. Our professional
                 team uses eco-friendly products to ensure a safe and healthy
                 environment for you.
               </p>
@@ -124,7 +106,7 @@
           </div>
         </section>
 
-        <section id="grid">
+        <section id="grid" class="animate">
           <div class="grid-services-container">
             <div class="service-card">
               <div class="icon"><i class="fa-solid fa-house"></i></div>
@@ -175,17 +157,24 @@
         </section>
 
         <section id="pass-through">
-          <div class="pass-through">
-            <p>✨</p>
-            <p>VACUUM</p>
-            <p>✨</p>
-            <p class="green">CLEANING</p>
-            <p>✨</p>
-            <p>SWEEPING</p>
-          
-          </div>
+        <div class="pass-through">
+          <span>✨</span>
+          <span>VACUUM</span>
+          <span>✨</span>
+          <span class="green">CLEANING</span>
+          <span>✨</span>
+          <span>SWEEPING</span>
+          <span>✨</span>
+          <span class="green">VACUUM</span>
+          <span>✨</span>
+          <span>CLEANING</span>
+          <span>✨</span>
+          <span>SWEEPING</span>
+        </div>
+
         </section>
-        <section id="why-choose-us">
+
+        <section id="why-choose-us" class="animate">
           <div class="why-choose-us">
             <div class="top-part">
               <div class="why">
@@ -195,26 +184,26 @@
                   <span class="green">Solution For Living</span> Spaces
                 </h2>
                 <p>
-                  Behind our commitment to provide a Best Cleaning Service, we
+                  Behind our commitment to provide the Best Cleaning Service, we
                   have strengths and differences that create trust and love from
                   customers.
                 </p>
               </div>
               <div class="sparkles">
-                <img src="./images/sparkles.png" alt="sparkles" />
+                <img loading="lazy" src="./images/sparkles.png" alt="Decorative sparkles" />
               </div>
             </div>
 
             <div class="bottom-part">
               <div class="bottom-img">
-                <img src="./images/why-us.jpg" alt="our cleaners smiling"  />
+                <img loading="lazy" src="./images/why-us.jpg" alt="Our smiling cleaning team" />
               </div>
               <div class="why-choose-us-text">
                 <div class="reason">
                   <div class="icons"><i class="fa-solid fa-briefcase"></i></div>
                   <h3>Top Trusted Companies</h3>
                   <p>
-                    Over 10 years of proviing industrial cleaning servicea,
+                    Over 10 years of providing industrial cleaning services,
                     Cetro Clean has served nearly 10,000 Customers with 99%
                     satisfaction.
                   </p>
@@ -223,17 +212,16 @@
                   <div class="icons"><i class="fas fa-building"></i></div>
                   <h3>High Quality</h3>
                   <p>
-                    We use the most advanced cleaning equipment ro clean all
-                    dust, stains and freshen up our clients work.
+                    We use the most advanced cleaning equipment to clean all
+                    dust, stains and freshen up our clients' work.
                   </p>
                 </div>
                 <div class="reason">
                   <div class="icons"><i class="fas fa-building"></i></div>
                   <h3>Green Cleaning Products</h3>
                   <p>
-                    We use Green cleaning processes, Green products
-                    biotechnology, biodegradable, do not harm the environment,
-                    users.
+                    We use Green cleaning processes and biotechnology products,
+                    biodegradable, do not harm the environment, users.
                   </p>
                 </div>
               </div>
@@ -241,45 +229,163 @@
           </div>
         </section>
 
-        <section id="featured-service">
+        <section id="featured-service" class="animate">
           <div class="featured-service">
-            
             <h6>FEATURED SERVICE</h6>
-            <h2>Our Company <span class="green"> Provides The Best </span>  Cleaning Service</h2>
+            <h2>
+              Our Company
+              <span class="green"> Provides The Best </span> Cleaning Service
+            </h2>
             <div class="features-grid">
               <div class="feat-services">
                 <ul>
                   <li>
-                    <a href="#" class="green">Targeted Cleaning <span class="fas fa-arrow-right"></span></a>
+                    <a href="#" class="green">Targeted Cleaning
+                      <span class="fas fa-arrow-right featured-arrows"></span></a>
                   </li>
                   <li>
-                    <a href="#">Specialized Cleaning <span class="fas fa-arrow-right"></span></a>
+                    <a href="#">Specialized Cleaning
+                      <span class="fas fa-arrow-right featured-arrows"></span></a>
                   </li>
                   <li>
-                    <a href="#">Skilled Cleaning <span class="fas fa-arrow-right"></span></a>
+                    <a href="#">Skilled Cleaning
+                      <span class="fas fa-arrow-right featured-arrows"></span></a>
                   </li>
                   <li>
-                    <a href="#">Regular Home Cleaning <span class="fas fa-arrow-right"></span></a>
+                    <a href="#">Regular Home Cleaning
+                      <span class="fas fa-arrow-right featured-arrows"></span></a>
                   </li>
                   <li>
-                    <a href="#">Move In Out Cleaning <span class="fas fa-arrow-right"></span></a>
+                    <a href="#">Move In Out Cleaning
+                      <span class="fas fa-arrow-right featured-arrows"></span></a>
                   </li>
                   <li>
-                    <a href="#">Construction Cleaning <span class="fas fa-arrow-right"></span></a>
+                    <a href="#">Construction Cleaning
+                      <span class="fas fa-arrow-right featured-arrows"></span></a>
                   </li>
                 </ul>
               </div>
               <div class="features-img">
-                <img src="./images/target-clean.jpg" alt="">
+                <img loading="lazy" src="./images/target-clean.jpg" alt="Targeted cleaning service demonstration" />
               </div>
-              
             </div>
           </div>
         </section>
+
+        <!-- trusted partners -->
+        <section id="trusted-partners" class="animate">
+          <div class="trusted-partners">
+            <div class="trusted-hrs">
+              <h6>OUR TRUSTED PARTNER</h6>
+              <h2>
+                Smart Cleaning
+                <span class="green"> Solution For You 24/7 </span> Hrs
+              </h2>
+              <p>
+                Behind our commitment to providing the best cleaning service, we
+                have strengths and differences that create trust and love from
+                Customers.
+              </p>
+              <p class="quote middleq">
+                <a href="#">
+                  Our Services
+                  <span class="fas fa-arrow-right quote-arrow"></span>
+                </a>
+              </p>
+
+              <div class="trust-reach-us">
+                <i class="fas fa-phone-volume"></i>
+                <div class="trust-call">
+                  <p>Need Help?</p>
+                  <p><a href="tel:233552649953">(+233) 55 264 9953</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="numbers">
+              <div>
+                <h2>299k</h2>
+                <h6>Successful Projects</h6>
+                <p>
+                  Over 250 successful projects delivered with quality and care
+                </p>
+              </div>
+              <div>
+                <h2>364+</h2>
+                <h6>Skilled Tradespeople</h6>
+                <p>Our team of 30 experts ensures top quality results</p>
+              </div>
+              <div>
+                <h2>199+</h2>
+                <h6>Happy Clients</h6>
+                <p>
+                  All of our clients are satisfied with our work and service
+                </p>
+              </div>
+            </div>
+
+          </div>
+          <div class="trust-img">
+            <img loading="lazy" src="./images/trust.png" alt="Trust certification badge" class="img1">
+            <!-- <img loading="lazy" src="./images/trust.png" alt="Trust certification badge" class="img2"> -->
+          </div>
+        </section>
       </main>
-      <footer></footer>
+
+      <footer>
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>CETRO</h3>
+            <p>Your trusted partner in professional cleaning services and exceptional quality.</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>About Us</h4>
+            <ul class="footer-links">
+              <li><a href="#why-choose-us">Our Team</a></li>
+              <li><a href="#trusted-partners">Testimonials</a></li>
+              <li><a href="#">Certifications</a></li>
+              <li><a href="#trusted-partners">Trusted Partners</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#grid">Services</a></li>
+              <li><a href="#why-choose-us">Why Choose Us</a></li>
+              <li><a href="#featured-service">Featured Service</a></li>
+              <li><a href="#trusted-partners">Trusted Partners</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: info@cetro.com</p>
+            <p>Phone: (+233) 55 264 9953</p>
+          </div>
+        </div>
+
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year"></span> CETRO. All rights reserved.</p>
+        </div>
+      </footer>
     </div>
 
     <script src="script.js"></script>
   </body>
+
 </html>
